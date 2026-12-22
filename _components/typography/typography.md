@@ -166,3 +166,11 @@ Letterspacing is the spacing between individual letterforms in a block of text. 
     </div>
   </div>
 </div>
+
+<h2 id="typography-settings">Typography settings</h2>
+
+Use these Sass settings to configure typefaces, font sizes, and default text styles. See [Configuring custom USWDS settings]({{ site.baseurl }}/documentation/settings/#configuring-custom-uswds-settings) for how to apply these settings.
+
+{% include settings-table.html
+  settings=site.data.settings.typography.contents
+%}

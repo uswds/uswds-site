@@ -1,10 +1,10 @@
-ariaLabel: Agency identifier,,,,,,
+ariaLabel: Agency identifier
 logos:
-  - path: img/gsa-logo.svg
-    alt: GSA Logo
+  - path: img/gsa-seal-white.svg
+    alt: GSA logo
 domain: designsystem.digital.gov
 disclaimer: |-
-  <span aria-hidden="true">An </span>official website of the <a href=https://gsa.gov>General Services Administration</a>
+  Powered by the <a href="https://www.gsa.gov/">U.S. General Services Administration</a>
 requiredLinks:
   - label: About GSA
     href: https://www.gsa.gov/about-us

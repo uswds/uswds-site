@@ -43,6 +43,14 @@ changelog:
   </div>
 </div>
 
+## USWDS is a set of guidelines
+
+USWDS is a set of guidelines, not a set of rules. Its principles, guidance and code are recommendations that help teams build accessible, consistent government services. Teams should follow them where they serve their users, and adapt them where they don't. Requirements come from law and policy, such as the 21st Century IDEA, Section 508 and the [federal website standards](https://standards.digital.gov/), not from the design system itself.
+
+### Versions are named by date
+
+USWDS releases are named by the date they ship, like `2027.01.15`, not with major, minor and patch numbers. A release's notes say what changed and whether anything needs your attention, so there's no need to debate whether a change counts as major or minor. Update regularly, read the notes for each release you skip over, and test before you ship.
+
 {:.border-top-05.border-primary.padding-top-3.margin-top-6}
 
 ## Before getting started with USWDS

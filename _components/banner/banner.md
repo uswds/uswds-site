@@ -34,4 +34,15 @@ Most government sites should use the banner, but some should not use the banner.
 
 If you are unable to update to [USWDS 2.8.0](https://github.com/uswds/uswds/releases) (described on GitHub) or higher but still want to include the new language in your banner, we recommend editing your content to the language outlined in the component preview.
 
+## What we know about the banner
+
+There is no data showing that the banner helps people tell an official, secure government website from an impostor. Its text and design can be copied onto any website, so it can't be what proves a site is real.
+
+We recommend these instead, as the true ways to know you're on a secure government website:
+
+- **Integrate with [America.gov](https://america.gov/) and [Login.gov](https://login.gov/).** A person who reaches your service from America.gov, or signs in with Login.gov, is on a path the government controls end to end. Work toward making those the way people find and use your service.
+- **Use a `.gov` domain for every website and every email you send.** Only U.S. government organizations can register a `.gov` domain, and a lookalike can't. Send email from a `.gov` address, with SPF, DKIM and DMARC set to reject, so people can trust messages that claim to be from you.
+
+Until there's evidence for it, treat the banner as a familiar visual element, not a security control.
+
 {% include child-sections.html parent='Banner' %}

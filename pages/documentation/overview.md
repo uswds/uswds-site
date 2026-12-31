@@ -62,6 +62,12 @@ You don’t need to understand the following concepts and tools to install the d
 
 We’ve created these resources to help designers start prototyping and developers start building quickly and establish a shared language to promote effective collaboration through the process of customizing and updating content. The [USWDS community](https://designsystem.digital.gov/about/community/) is also a resource available to you. Please get in touch with any questions, recommendations, before, during, and/or after getting started.
 
+### Versions are named by date
+
+USWDS releases are named by the date they ship, like `2027.1.15`, not with major, minor, and patch numbers. A release's notes say what changed and whether anything needs your attention. Earlier releases keep the numbers they shipped with, like `3.14.0`.
+
+Pin the exact version you've tested, because an npm range like `^2027.1.15` accepts every later release that year. Update regularly, read the notes for each release you skip over, and test before you ship.
+
 ## Adopt USWDS incrementally
 
 <div class="">

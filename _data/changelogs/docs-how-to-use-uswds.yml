@@ -7,6 +7,7 @@ items:
     summaryAdditional: Requirements come from law and policy, not from the design system itself.
     isBreaking: false
     affectsGuidance: true
+    githubPr: 3334
     githubRepo: uswds-site
   - date: 2026-08-03
     summary: Updated the Designers card to reference Figma and Sketch.

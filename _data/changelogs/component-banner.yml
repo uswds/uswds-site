@@ -2,6 +2,17 @@ title: Banner
 type: component
 changelogURL:
 items:
+  - date: NNNN-NN-NN
+    summary: Added guidance on what research shows about the banner.
+    summaryAdditional: The guidance recommends integrating with America.gov and Login.gov, and using a .gov or .mil domain for websites and email.
+    isBreaking: false
+    affectsGuidance: true
+    githubRepo: uswds-site
+  - date: NNNN-NN-NN
+    summary: Removed claims that the banner assures visitors a site is official and secure.
+    isBreaking: false
+    affectsGuidance: true
+    githubRepo: uswds-site
   - date: 2026-09-16
     summary: Updated web component support guidance to point to GitHub Discussions.
     isBreaking: false

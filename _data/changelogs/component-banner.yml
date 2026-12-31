@@ -7,11 +7,13 @@ items:
     summaryAdditional: The guidance recommends integrating with America.gov and Login.gov, and using a .gov or .mil domain for websites and email.
     isBreaking: false
     affectsGuidance: true
+    githubPr: 3335
     githubRepo: uswds-site
   - date: NNNN-NN-NN
     summary: Removed claims that the banner assures visitors a site is official and secure.
     isBreaking: false
     affectsGuidance: true
+    githubPr: 3335
     githubRepo: uswds-site
   - date: 2026-09-16
     summary: Updated web component support guidance to point to GitHub Discussions.

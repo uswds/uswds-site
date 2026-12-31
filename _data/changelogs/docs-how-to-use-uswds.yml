@@ -2,6 +2,13 @@ title: How to use USWDS
 type: documentation
 changelogURL:
 items:
+  - date: NNNN-NN-NN
+    summary: Added a section that describes USWDS as a set of guidelines.
+    summaryAdditional: Requirements come from law and policy, not from the design system itself.
+    isBreaking: false
+    affectsGuidance: true
+    githubPr: 3334
+    githubRepo: uswds-site
   - date: 2026-08-03
     summary: Updated the Designers card to reference Figma and Sketch.
     summaryAdditional: Added Figma to the mention of Sketch to reflect the [Getting started for designers page](https://designsystem.digital.gov/documentation/getting-started-for-designers/#uswds-for-designers-2).

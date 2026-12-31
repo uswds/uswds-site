@@ -43,6 +43,10 @@ changelog:
   </div>
 </div>
 
+## USWDS is a set of guidelines
+
+USWDS is a set of guidelines, not a set of rules. Its principles, guidance, and code are recommendations that help teams build accessible, consistent government services. Teams should follow them where they serve their users, and adapt them where they don't. Requirements come from law and policy, such as the 21st Century IDEA, Section 508, and the [federal website standards](https://standards.digital.gov/), not from the design system itself.
+
 {:.border-top-05.border-primary.padding-top-3.margin-top-6}
 
 ## Before getting started with USWDS
